@@ -98,6 +98,10 @@ powershell -File server-mod/build.ps1           # 需要 Java 25；产出 build/
 基于上游 1.8.0 的改动补丁；完整可构建源码在上游 fork 的分支：
 <https://github.com/AngelicaeTao/DangoMusic/tree/feat/room-list>（GPL-3.0，可与上游逐行 diff）。
 
+改动过的 5 个文件也原样放在 `client-changes/`（`PartyTransport.kt`、`ServerTransport.kt`、`PartyServer.kt`、
+`PartyPage.kt`、`zh_cn.tsv`）并附一份 `room-list.patch`：即使 fork 分支失效，也能对着上游 1.8.0 直接还原出
+发行包里那个客户端 jar 的源码。
+
 ```powershell
 git clone https://github.com/Sorihiko/DangoMusic.git
 cd DangoMusic && git checkout 1.8.0  # 或对应 tag
